@@ -1,0 +1,138 @@
+/* Root page styling */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', 'Open Sans', Arial, sans-serif;
+  background: #f6f8fb;
+}
+
+/* Logo styles and hover/filter transitions */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+  display: inline-block;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Logo spin animation */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Navigation Buttons */
+button {
+  font-weight: 600;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+/* Make nav easier to use on smaller screens */
+nav button {
+  margin-bottom: 6px;
+}
+
+/* Cards and popups */
+.card,
+.bg-white {
+  background: #fff;
+  padding: 2em;
+  border-radius: 1.5rem;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.07), 0 1.5px 6px -1.5px rgba(0,0,0,.04);
+}
+
+/* Modal/Popup */
+.fixed {
+  z-index: 2000;
+}
+.bg-black.bg-opacity-40,
+.bg-black.bg-opacity-50 {
+  backdrop-filter: blur(2px);
+}
+
+/* Floating button styling */
+.fixed .rounded-full {
+  box-shadow: 0 2px 18px rgba(63, 81, 181, .12);
+}
+
+/* Modal inner card */
+.bg-white.p-8.rounded-xl.shadow-lg {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Chart container */
+.bg-blue-50,
+.bg-yellow-50 {
+  background: linear-gradient(100deg, #edf6fe 0%, #fef8ed 100%);
+  border-radius: 1.2rem;
+}
+
+/* Dashboard header */
+.text-4xl {
+  font-family: 'Nunito', 'Open Sans', Arial, sans-serif;
+  letter-spacing: -1.2px;
+}
+
+/* Read-the-docs link */
+.read-the-docs {
+  color: #888;
+}
+
+/* Table styles for Explorer/Stats */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 1em;
+}
+table th, table td {
+  padding: .5em;
+  text-align: left;
+}
+tr {
+  border-bottom: 1px solid #e6e6e6;
+}
+
+/* Misc */
+.shadow {
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.07), 0 1.5px 6px -1.5px rgba(0,0,0,.04);
+}
+.rounded-xl,
+.rounded-2xl {
+  border-radius: 1.5rem;
+}
+
+input, button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Success/Toast popup */
+.animate-bounce {
+  animation: bounce 0.9s infinite alternate;
+}
+@keyframes bounce {
+  to { transform: translateY(-5px); }
+}
